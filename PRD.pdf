@@ -15,7 +15,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 4343 >>
+<< /Length 4374 >>
 stream
 0.06 0.12 0.22 rg 0 754 595 88 re f
 0.05 0.64 0.77 rg 0 750 595 4 re f
@@ -49,7 +49,7 @@ stream
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 313 Tm (local usa tabelas fict\355cias e subconjuntos de SQL Server/MySQL, sem banco real. A) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 299 Tm (explica\347\343o profissional \351 est\341tica. O tutorial tem seis passos; F1 abre a orienta\347\343o. A) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 285 Tm (central de conhecimento tem pesquisa, FAQ, documenta\347\343o e calculadoras de indicadores) Tj ET
-0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 271 Tm (preenchidas manualmente.) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 271 Tm (preenchidas manualmente. Acesse Aula pelo menu lateral.) Tj ET
 0.82 0.86 0.9 RG 44 49 m 551 49 l S
 0.32 0.40 0.49 rg BT /F1 9 Tf 1 0 0 1 44 32 Tm (Douglas Corr\352a Cavasso | Dezembro de 2026) Tj ET
 0.32 0.40 0.49 rg BT /F1 9 Tf 1 0 0 1 510 32 Tm (1 / 2) Tj ET
@@ -59,7 +59,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 5039 >>
+<< /Length 5088 >>
 stream
 0.06 0.12 0.22 rg 0 754 595 88 re f
 0.05 0.64 0.77 rg 0 750 595 4 re f
@@ -69,8 +69,8 @@ stream
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 703 Tm (No Windows 10/11, extraia integralmente o pacote, preserve a pasta APP e execute) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 689 Tm (INICIAR.bat. Requer Python 3.11 ou superior e Edge WebView2; a primeira execu\347\343o pode) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 675 Tm (baixar depend\352ncias. Em caso de erro, consulte %LOCALAPPDATA%\\NexSQL\\instalacao.log. A) Tj ET
-0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 661 Tm (homologa\347\343o nativa Windows est\341 pendente.) Tj ET
-0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 634 Tm (06. Fluxo investigativo e exemplo documentado) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 661 Tm (homologa\347\343o nativa Windows est\341 pendente. O WinGet pode instalar o Python ausente.) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 634 Tm (06. Fluxo investigativo e exemplo fict\355cio) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 615 Tm (Defina cliente, ambiente, objetivo, chave e resultado esperado. Organize e interprete o) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 601 Tm (SQL; obtenha retornos por execu\347\343o externa autorizada de consultas de leitura; importe) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 587 Tm (os dados e compare evid\352ncias. Investigue filtros e cardinalidade; formule hip\363teses,) Tj ET
@@ -82,7 +82,7 @@ stream
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 503 Tm (universal.) Tj ET
 0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 476 Tm (07. Arquitetura, seguran\347a e limites) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 457 Tm (Interface HTML/CSS/JavaScript, Python/HTTP local em loopback, pywebview e armazenamento) Tj ET
-0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 443 Tm (local. O modo manual bloqueia execu\347\343o de SQL e conex\365es externas pelo aplicativo. O) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 443 Tm (local. O modo manual bloqueia a execu\347\343o profissional de SQL e conex\365es a bancos externos. O) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 429 Tm (cofre opcional n\343o protege todos os arquivos. N\343o compartilhe credenciais, dados) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 415 Tm (pessoais ou informa\347\365es confidenciais no NotebookLM; use dados fict\355cios ou) Tj ET
 0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 401 Tm (anonimizados. O NexSQL n\343o \351 compilador SQL completo; convers\365es e hip\363teses exigem) Tj ET
@@ -113,10 +113,10 @@ xref
 0000000218 00000 n 
 0000000320 00000 n 
 0000000456 00000 n 
-0000004850 00000 n 
-0000004986 00000 n 
+0000004881 00000 n 
+0000005017 00000 n 
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-10076
+10156
 %%EOF
